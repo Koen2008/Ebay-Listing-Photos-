@@ -5,4 +5,4 @@ Tools to speed up eBay.ca listings for Pokémon cards and clothing: SKU tracking
 
 `card-batch-1/<SKU>/` holds the photos for each listing (KN-0001 to KN-0112), resized to 1600px on the long edge with metadata stripped. Files are in listing order: front first, then back, and `copyN` for each copy when quantity is more than 1. The eBay upload file's "Item photo URL" column links to these files through raw.githubusercontent.com, so this repository must stay public until eBay has copied the photos.
 
-`electronics-batch-3/<SKU>/` holds the photos for KN-0123 to KN-0127 (USB cable, headset transmitter, Xbox headset adapter, action camera and controller): cropped close to the item, slightly brightened, metadata stripped. Files are in listing order.
+`electronics-batch-3/<SKU>/` holds the photos for KN-0123 to KN-0125, FB-0024 and FB-0025 (USB cable, headset transmitter, Xbox headset adapter, action camera and controller): cropped close to the item, slightly brightened, metadata stripped. Files are in listing order.
